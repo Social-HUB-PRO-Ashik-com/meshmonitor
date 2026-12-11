@@ -89,7 +89,7 @@
     "react-i18next": "^17.0.13",
     "react-leaflet": "^5.0.0",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.18.3",
+    "react-router-dom": "^7.18.7",
     "recharts": "^3.9.2",
     "remark-gfm": "^4.0.1",
     "rotating-file-stream": "^3.2.10",
